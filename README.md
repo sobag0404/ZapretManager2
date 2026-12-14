@@ -2,7 +2,9 @@
 
 Windows-приложение для YouTube, Discord, игр Photon и Telegram Desktop.
 
-**[Скачать установщик](https://github.com/sobag0404/ZapretManager2/releases/latest/download/ZapretManager2-Setup.exe)**
+**[Скачать установщик](https://github.com/sobag0404/ZapretManager2/releases/latest/download/FreeFlow-Setup.exe)**
+
+[Прежняя ссылка](https://github.com/sobag0404/ZapretManager2/releases/latest/download/ZapretManager2-Setup.exe) тоже работает. Оба файла устанавливают один и тот же FreeFlow. Если приложение уже установлено, нажмите «Обновить».
 
 Запустите установщик, затем откройте «FreeFlow» и нажмите «Включить». Для запуска сетевого движка подтвердите запрос Windows. Требуется 64-битная Windows 10 или 11.
 
